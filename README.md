@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/gittub67/ngl-open/releases"><img src="https://img.shields.io/badge/Release-v1.0.0-EC4899?style=for-the-badge" alt="Release v1.0.0" /></a>
-  <a href="https://github.com/gittub67/ngl-open/raw/main/releases/ngl-open-v1.0.0.apk"><img src="https://img.shields.io/badge/Download-APK%20(17%20MB)-111827?style=for-the-badge&logo=android" alt="Download APK" /></a>
+  <a href="https://github.com/gittub67/ngl-open/releases"><img src="https://img.shields.io/badge/Release-v1.1.1-EC4899?style=for-the-badge" alt="Release v1.1.1" /></a>
+  <a href="https://github.com/gittub67/ngl-open/raw/main/releases/ngl-open-v1.1.1.apk"><img src="https://img.shields.io/badge/Download-APK%20(17%20MB)-111827?style=for-the-badge&logo=android" alt="Download APK" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge" alt="MIT License" /></a>
   <img src="https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?style=for-the-badge&logo=kotlin" alt="Kotlin & Jetpack Compose" />
 </p>
@@ -56,7 +56,7 @@ I built **NGL Open** as a personal, open-source alternative where **everything i
 
 Grab the pre-built APK directly on your phone (Android 8.0+ / API 26+):
 
-- **[Download `ngl-open-v1.0.0.apk`](https://github.com/gittub67/ngl-open/raw/main/releases/ngl-open-v1.0.0.apk)** (also linked on the **[Releases](https://github.com/gittub67/ngl-open/releases)** page)
+- **[Download `ngl-open-v1.1.1.apk`](https://github.com/gittub67/ngl-open/raw/main/releases/ngl-open-v1.1.1.apk)** (also linked on the **[Releases](https://github.com/gittub67/ngl-open/releases)** page)
 
 ---
 
