@@ -32,8 +32,8 @@ class NglRepository(context: Context) {
                 username = obj.optString("username", ""),
                 avatarEmoji = obj.optString("avatarEmoji", "😎"),
                 platform = obj.optString("platform", "Instagram"),
-                serverUrl = obj.optString("serverUrl", "http://10.0.2.2:3000"),
-                offlineMode = obj.optBoolean("offlineMode", true),
+                serverUrl = obj.optString("serverUrl", "https://ngl-open-backend.onrender.com"),
+                offlineMode = obj.optBoolean("offlineMode", false),
                 hiddenWords = obj.optJSONArray("hiddenWords").toStringList(),
                 blockedSenders = obj.optJSONArray("blockedSenders").toStringList()
             )

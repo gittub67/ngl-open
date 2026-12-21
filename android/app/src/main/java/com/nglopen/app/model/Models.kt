@@ -40,8 +40,8 @@ data class UserProfile(
     val username: String = "",
     val avatarEmoji: String = "😎",
     val platform: String = "Instagram",
-    val serverUrl: String = "http://10.0.2.2:3000",
-    val offlineMode: Boolean = true,
+    val serverUrl: String = "https://ngl-open-backend.onrender.com",
+    val offlineMode: Boolean = false,
     val hiddenWords: List<String> = emptyList(),
     val blockedSenders: List<String> = emptyList()
 )

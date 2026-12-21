@@ -118,7 +118,7 @@ fun SettingsScreen(
                     value = serverInput,
                     onValueChange = { serverInput = it },
                     label = { Text("Self-hosted backend URL") },
-                    placeholder = { Text("http://10.0.2.2:3000") },
+                    placeholder = { Text("https://ngl-open-backend.onrender.com") },
                     singleLine = true,
                     modifier = Modifier.fillMaxWidth(),
                     shape = RoundedCornerShape(14.dp)
