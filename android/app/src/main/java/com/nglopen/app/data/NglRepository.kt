@@ -2,6 +2,7 @@ package com.nglopen.app.data
 
 import android.content.Context
 import com.nglopen.app.model.AnonymousMessage
+import com.nglopen.app.model.AppThemeMode
 import com.nglopen.app.model.SenderHints
 import com.nglopen.app.model.UserProfile
 import kotlinx.coroutines.Dispatchers
@@ -28,6 +29,8 @@ class NglRepository(context: Context) {
         val raw = prefs.getString("profile", null) ?: return UserProfile()
         return try {
             val obj = JSONObject(raw)
+            val themeName = obj.optString("themeMode", AppThemeMode.SYSTEM.name)
+            val parsedTheme = runCatching { AppThemeMode.valueOf(themeName) }.getOrDefault(AppThemeMode.SYSTEM)
             UserProfile(
                 username = obj.optString("username", ""),
                 avatarEmoji = obj.optString("avatarEmoji", "😎"),
@@ -35,7 +38,9 @@ class NglRepository(context: Context) {
                 serverUrl = obj.optString("serverUrl", "https://ngl-open-backend.onrender.com"),
                 offlineMode = obj.optBoolean("offlineMode", false),
                 hiddenWords = obj.optJSONArray("hiddenWords").toStringList(),
-                blockedSenders = obj.optJSONArray("blockedSenders").toStringList()
+                blockedSenders = obj.optJSONArray("blockedSenders").toStringList(),
+                themeMode = parsedTheme,
+                targetFps = obj.optInt("targetFps", 120)
             )
         } catch (_: Exception) {
             UserProfile()
@@ -51,6 +56,8 @@ class NglRepository(context: Context) {
             put("offlineMode", profile.offlineMode)
             put("hiddenWords", JSONArray(profile.hiddenWords))
             put("blockedSenders", JSONArray(profile.blockedSenders))
+            put("themeMode", profile.themeMode.name)
+            put("targetFps", profile.targetFps)
         }
         prefs.edit().putString("profile", obj.toString()).apply()
     }

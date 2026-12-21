@@ -6,6 +6,7 @@ import androidx.lifecycle.viewModelScope
 import com.nglopen.app.data.NglRepository
 import com.nglopen.app.data.PromptCatalog
 import com.nglopen.app.model.AnonymousMessage
+import com.nglopen.app.model.AppThemeMode
 import com.nglopen.app.model.CardTheme
 import com.nglopen.app.model.GamePrompt
 import com.nglopen.app.model.UserProfile
@@ -228,6 +229,23 @@ class NglViewModel(application: Application) : AndroidViewModel(application) {
             )
             refreshInbox()
             _uiState.update { it.copy(statusBanner = "New anonymous message delivered to Inbox!") }
+        }
+    }
+
+    fun setThemeMode(mode: AppThemeMode) {
+        val updated = _uiState.value.profile.copy(themeMode = mode)
+        repo.saveProfile(updated)
+        _uiState.update { it.copy(profile = updated) }
+    }
+
+    fun setTargetFps(fps: Int) {
+        val updated = _uiState.value.profile.copy(targetFps = fps)
+        repo.saveProfile(updated)
+        _uiState.update {
+            it.copy(
+                profile = updated,
+                statusBanner = "Display refresh target set to ${fps} FPS"
+            )
         }
     }
 

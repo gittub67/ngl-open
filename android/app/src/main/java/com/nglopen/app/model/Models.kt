@@ -36,6 +36,10 @@ data class AnonymousMessage(
     val replyText: String = ""
 )
 
+enum class AppThemeMode {
+    SYSTEM, LIGHT, DARK
+}
+
 data class UserProfile(
     val username: String = "",
     val avatarEmoji: String = "😎",
@@ -43,5 +47,7 @@ data class UserProfile(
     val serverUrl: String = "https://ngl-open-backend.onrender.com",
     val offlineMode: Boolean = false,
     val hiddenWords: List<String> = emptyList(),
-    val blockedSenders: List<String> = emptyList()
+    val blockedSenders: List<String> = emptyList(),
+    val themeMode: AppThemeMode = AppThemeMode.SYSTEM,
+    val targetFps: Int = 120
 )
