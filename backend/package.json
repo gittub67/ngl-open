@@ -1,0 +1,14 @@
+{
+  "name": "ngl-open-backend",
+  "version": "1.0.0",
+  "description": "Self-hosted anonymous Q&A backend and web submission page for NGL Open",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test server.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

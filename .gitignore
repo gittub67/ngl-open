@@ -1,0 +1,11 @@
+# Node.js
+backend/node_modules/
+backend/data/
+
+# Android / Gradle
+android/.gradle/
+android/.idea/
+android/local.properties
+android/**/build/
+*.iml
+.DS_Store
